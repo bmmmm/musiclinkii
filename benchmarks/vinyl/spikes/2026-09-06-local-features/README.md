@@ -1,24 +1,17 @@
 # Spike 2026-09-06: local-feature verification and pressing disambiguation
 
-Developer-only record of the experiments summarised in
+Developer-only remains of the experiments whose results are in
 `docs/vinyl-index-plan.md` ("Prüfstufe mit lokalen Merkmalen"). Nothing here is
 loaded by the application.
 
-- `data/make-variants.py` regenerates the mild/hard phone-like variants and the
-  synthetic pressing overlays from `.cache/vinyl-benchmark/covers/*.jpg`
-  (produced by `scripts/build-vinyl-benchmark.mjs`); `data/index.json` lists the
-  generated files. `data/candidates.json` and `data/download.log` hold the
-  MusicBrainz release ids of the 24 real Cover Art Archive pressings
-  (`https://coverartarchive.org/release/<mbid>/front-500`). Images are
-  third-party cover art and are not committed.
-- `classical/` — ORB, AKAZE, SIFT with OpenCV 4.14 (`opencv-python-headless<5`;
-  OpenCV 5 dropped AKAZE), RANSAC homography, plausibility gate, block-residual
-  pressing tests. `results.json` is the aggregate written by `collect.py`.
-- `dino/` — DINOv2-small q4 ONNX patch tokens (`Xenova/dinov2-small`,
-  onnxruntime CPU), mutual-nearest-neighbour and RANSAC scores, per-patch
-  pressing tests. `results.json` holds every reported number.
+- `data/candidates.json` lists real 12" pressings by MusicBrainz release id;
+  `"used": true` marks the 24 whose Cover Art Archive front
+  (`https://coverartarchive.org/release/<mbid>/front-500`) the spike compared.
+  Images are third-party cover art and are not committed.
+- `dino/extract.py` writes the DINOv2-small q4 ONNX patch tokens of every image
+  in an `index.json` (rows with `name` and `original`). It reads that index and
+  its images from `verify/` next to the script's own directory. Python via
+  `uv venv --python 3.12` with numpy, pillow, onnxruntime, transformers.
 
-The scripts were written against a session scratch directory; the absolute
-paths at the top of each file must be pointed at a local copy of the generated
-images before rerunning. Python via `uv venv --python 3.12` with numpy, pillow,
-opencv-python-headless<5, onnxruntime, transformers.
+The other scripts (OpenCV keypoints, pressing tests, synthetic variants) and the
+raw results were removed; `git show 8c7a323:benchmarks/vinyl/spikes/2026-09-06-local-features/<file>` brings them back.

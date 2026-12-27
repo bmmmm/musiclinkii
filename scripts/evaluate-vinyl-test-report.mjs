@@ -128,9 +128,8 @@ function dataUrlBytes(dataUrl) {
   return Buffer.from(match[2], 'base64');
 }
 
-// Held-out set in the row layout of benchmarks/vinyl/spikes/*/data/index.json
-// (`name`, `original`; the spike's synthetic `mild`/`hard` variants do not
-// exist for real photos) plus the truth and the recorded vector.
+// Held-out set in the row layout benchmarks/vinyl/spikes/*/dino/extract.py
+// reads (`name`, `original`) plus the truth and the recorded vector.
 export async function writeHeldOut(report, directory) {
   const photos = path.join(directory, 'photos');
   await mkdir(photos, { recursive: true });

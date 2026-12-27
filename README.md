@@ -177,8 +177,7 @@ node scripts/evaluate-vinyl-test-report.mjs \
 `--heldout` additionally writes `photos/<entryId>.jpg` and an `index.json`
 whose rows use the spike layout (`name`, `original`, plus the truth and the
 recorded vector), so `benchmarks/vinyl/spikes/*/dino/extract.py` reads it
-unchanged; the classical spike scripts also expect synthetic `mild`/`hard`
-variants, which real photos do not have. The directory is ignored by git.
+unchanged. The directory is ignored by git.
 
 **Cache busting is automatic — nothing to bump by hand.** Every asset
 reference in `index.html` carries the marker `v=dev`, and the pages workflow

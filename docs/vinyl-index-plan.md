@@ -169,9 +169,10 @@ verifiziert und Pressungen mit identischem Artwork unterscheidet? Testdaten:
 `benchmarks/vinyl/runner.mjs`, 40 synthetische Pressungen (Katalogstreifen,
 Aufkleber) und 24 echte CAA-Frontcover aus drei Release-Groups (je 8
 offizielle 12"-Pressungen von Dark Side of the Moon, Abbey Road, Rumours).
-Alle DINOv2-Zahlen gelten für `Xenova/dinov2-small` q4. Skripte,
-Ergebnisdateien und die MBIDs der echten Pressungen liegen unter
-`benchmarks/vinyl/spikes/2026-09-06-local-features/`; die Bilder nicht.
+Alle DINOv2-Zahlen gelten für `Xenova/dinov2-small` q4. Die
+MBIDs der echten Pressungen und `extract.py` liegen unter
+`benchmarks/vinyl/spikes/2026-09-06-local-features/`, übrige Skripte und
+Rohergebnisse in Git (Stand `8c7a323`); die Bilder nicht.
 
 ### Verifikation der Kandidaten
 

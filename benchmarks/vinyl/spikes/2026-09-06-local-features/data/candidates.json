@@ -3,13 +3,15 @@
   "album": "Abbey_Road",
   "mbid": "c15a59e7-194c-437d-b8b0-c2eaebd806c2",
   "country": "US",
-  "date": "1976"
+  "date": "1976",
+  "used": true
  },
  {
   "album": "Abbey_Road",
   "mbid": "ecd965f4-f75f-4360-9dde-26f31dc44f46",
   "country": "US",
-  "date": "2012"
+  "date": "2012",
+  "used": true
  },
  {
   "album": "Abbey_Road",
@@ -21,25 +23,29 @@
   "album": "Abbey_Road",
   "mbid": "d5f3d527-edb8-4534-a1c6-1e433262e5c1",
   "country": "CA",
-  "date": "1976"
+  "date": "1976",
+  "used": true
  },
  {
   "album": "Abbey_Road",
   "mbid": "27f534f7-12c5-4c56-8dda-39fbdad10c17",
   "country": "US",
-  "date": "1980"
+  "date": "1980",
+  "used": true
  },
  {
   "album": "Abbey_Road",
   "mbid": "3c2cfb3b-063e-4742-bb88-6699ef674589",
   "country": "XE",
-  "date": "2012"
+  "date": "2012",
+  "used": true
  },
  {
   "album": "Abbey_Road",
   "mbid": "03437e02-835f-3a0a-a37c-48a36c2e852a",
   "country": "ES",
-  "date": "1969"
+  "date": "1969",
+  "used": true
  },
  {
   "album": "Abbey_Road",
@@ -57,13 +63,15 @@
   "album": "Abbey_Road",
   "mbid": "d5625820-d8fb-403a-a920-c40d62c406fe",
   "country": "US",
-  "date": "1986"
+  "date": "1986",
+  "used": true
  },
  {
   "album": "Abbey_Road",
   "mbid": "05e77dbd-1c4f-4e5e-8461-caac6e5fbae7",
   "country": "GB",
-  "date": "1969"
+  "date": "1969",
+  "used": true
  },
  {
   "album": "Abbey_Road",
@@ -147,43 +155,50 @@
   "album": "Rumours",
   "mbid": "7ec069c0-4424-3169-8ed0-d5e2473e0e84",
   "country": "GB",
-  "date": "1977"
+  "date": "1977",
+  "used": true
  },
  {
   "album": "Rumours",
   "mbid": "081ea37e-db59-4332-8cd2-ad020cb93af6",
   "country": "US",
-  "date": "1977"
+  "date": "1977",
+  "used": true
  },
  {
   "album": "Rumours",
   "mbid": "15504189-661a-4e33-8bd0-3e52a3249b84",
   "country": "XG",
-  "date": "1979"
+  "date": "1979",
+  "used": true
  },
  {
   "album": "Rumours",
   "mbid": "cce890f6-1971-4814-a044-9e7f1f56bbdf",
   "country": "DE",
-  "date": "1977"
+  "date": "1977",
+  "used": true
  },
  {
   "album": "Rumours",
   "mbid": "eafa5bbd-7510-4195-8bf8-74d091871548",
   "country": "US",
-  "date": "2011"
+  "date": "2011",
+  "used": true
  },
  {
   "album": "Rumours",
   "mbid": "0d6324af-beec-4e93-bb9c-9a30d0ef6dce",
   "country": "US",
-  "date": "2011"
+  "date": "2011",
+  "used": true
  },
  {
   "album": "Rumours",
   "mbid": "7af0eb9d-0c96-4b7b-93b3-87b87d0fd9e6",
   "country": "XW",
-  "date": "2020"
+  "date": "2020",
+  "used": true
  },
  {
   "album": "Rumours",
@@ -195,7 +210,8 @@
   "album": "Rumours",
   "mbid": "34879cc9-1967-4d3a-952c-ec6f7e5a2050",
   "country": "US",
-  "date": "2011"
+  "date": "2011",
+  "used": true
  },
  {
   "album": "Rumours",
@@ -291,43 +307,50 @@
   "album": "The_Dark_Side_of_the_Moon",
   "mbid": "3df425d2-b33e-424c-acd3-d949ea09e2c8",
   "country": "GB",
-  "date": "2016"
+  "date": "2016",
+  "used": true
  },
  {
   "album": "The_Dark_Side_of_the_Moon",
   "mbid": "61288af4-6fdb-42be-b94e-7e7b90258951",
   "country": "DE",
-  "date": "1978"
+  "date": "1978",
+  "used": true
  },
  {
   "album": "The_Dark_Side_of_the_Moon",
   "mbid": "956fbc58-362d-43b8-b880-3779e0508559",
   "country": "DE",
-  "date": "1977"
+  "date": "1977",
+  "used": true
  },
  {
   "album": "The_Dark_Side_of_the_Moon",
   "mbid": "6f69054c-cde6-446b-9c0e-fbbefd1197b2",
   "country": "CA",
-  "date": "1973"
+  "date": "1973",
+  "used": true
  },
  {
   "album": "The_Dark_Side_of_the_Moon",
   "mbid": "3fde611f-de09-46c9-8233-731b3e2ed76f",
   "country": "YU",
-  "date": "1973"
+  "date": "1973",
+  "used": true
  },
  {
   "album": "The_Dark_Side_of_the_Moon",
   "mbid": "37dba27d-895a-4d74-9679-d39f7c816f4b",
   "country": "US",
-  "date": "2016"
+  "date": "2016",
+  "used": true
  },
  {
   "album": "The_Dark_Side_of_the_Moon",
   "mbid": "29e1c397-5030-4d89-ae02-95b849d8d596",
   "country": "JP",
-  "date": "1974"
+  "date": "1974",
+  "used": true
  },
  {
   "album": "The_Dark_Side_of_the_Moon",
@@ -345,7 +368,8 @@
   "album": "The_Dark_Side_of_the_Moon",
   "mbid": "b8ee4313-2915-40f1-913d-ac0315b4ba3d",
   "country": "GB",
-  "date": "1973"
+  "date": "1973",
+  "used": true
  },
  {
   "album": "The_Dark_Side_of_the_Moon",
